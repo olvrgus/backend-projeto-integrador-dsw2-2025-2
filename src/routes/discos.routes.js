@@ -5,8 +5,12 @@ import { pool } from "../database/db.js";
 import multer from "multer"; // import do multer
 import path from "path";     // import do path
 import fs from "fs";         // import do fs
+import { authMiddleware } from "../middlewares/auth.js";
 
 const router = Router();
+
+
+
 
 // setup mínimo de upload em disco
 const uploadDir = path.resolve('uploads');
