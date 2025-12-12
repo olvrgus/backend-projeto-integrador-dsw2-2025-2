@@ -1,0 +1,36 @@
+{
+  "name": "projeto-integrador-dsw2-2025-2",
+  "version": "1.0.0",
+  "description": "Doom’s Disk — loja virtual de discos",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon ./src/server.js",
+    "start": "node ./src/server.js",
+    "reset-database": "node ./src/commands/reset-database.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olvrgus/projeto-integrador-dsw2-2025-2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/olvrgus/projeto-integrador-dsw2-2025-2/issues"
+  },
+  "homepage": "https://github.com/olvrgus/projeto-integrador-dsw2-2025-2#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "i": "^0.3.7",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "npm": "^11.6.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
